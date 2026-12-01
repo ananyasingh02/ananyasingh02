@@ -1,17 +1,26 @@
 # Hi, I'm Ananya Singh
 
 **Application Software Engineer II at Oracle**  
-Java systems · Python · Go · Applied AI
+Java systems · Python · Go · Telecom · Applied AI
 
-I work on application software at Oracle, with experience in Java systems and proficiency in Python and Go. My professional experience also includes AI projects involving retrieval-augmented generation (RAG) and large language models (LLMs).
+I work on live 4G telecom infrastructure deployed at enterprise scale. My experience spans Java systems, customer issue resolution, performance benchmarking, and automation, alongside AI projects involving retrieval-augmented generation (RAG) and large language models (LLMs).
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/ananya---singh/)
+
+## Engineering experience
+
+- **Oracle:** work on enterprise telecom software, own customer issues through resolution, benchmark performance at scale, and build automation.
+- **Applied AI:** experience with AI, RAG, and LLM projects at work.
+- **Accenture internship:** developed Python APIs to interact with AWS services in a serverless architecture, including AWS Lambda and S3, using AWS SAM and the AWS CLI.
 
 ## Technical focus
 
 | Area | Experience |
 | --- | --- |
-| Software engineering | Java systems and application development |
 | Programming | Java, Python, Go |
-| Applied AI | AI projects, retrieval-augmented generation (RAG), large language models (LLMs) |
+| Systems | Java application development, 4G telecom, debugging, performance benchmarking |
+| Cloud & automation | Python APIs, AWS Lambda, Amazon S3, AWS SAM, AWS CLI |
+| Applied AI | Retrieval-augmented generation (RAG), large language models (LLMs) |
 
 ## Selected project contributions
 
@@ -29,10 +38,11 @@ A team project exploring football player data through visualization and machine 
 
 [View my contribution](https://github.com/Govind216/Football-Data-Visualization/commit/6470768e1bd32ecb8bdf1f7042a2ecd12c309cf1) · **Python / Jupyter Notebook**
 
+## Education & professional learning
+
+- **B.Tech in Computer Science**, Vellore Institute of Technology, 2020–2024.
+- **Java SE**, Oracle, issued February 2024.
+
 ## More on my GitHub
 
 [Distance-vector](https://github.com/ananyasingh02/Distance-vector) — a fork of [shahzad-virani/Distance-vector](https://github.com/shahzad-virani/Distance-vector), a Python implementation of distance-vector routing using the Bellman–Ford algorithm.
-
----
-
-My professional experience spans Java systems and applied AI; the repositories linked here showcase my public project contributions.
